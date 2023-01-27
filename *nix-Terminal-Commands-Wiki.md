@@ -31,4 +31,15 @@ You can also use the command to concatenate multiple files and display the resul
 `cat file1.txt file2.txt`  
 ![image](https://user-images.githubusercontent.com/116583927/215142733-98edf031-5a67-43a2-beee-fa6722af9a12.png)
 
-   
+  
+  
+  
+# Another command
+Here I talk about a different command.  
+  
+## Flags and Parameters  
+### flag 1  
+blah blah blah   
+  
+### flag 2  
+more blah blah 
