@@ -24,8 +24,9 @@ The -n flag is an option for the 'cat' command that causes it to number each lin
 `cat -n test.txt`
 
 This would display the contents of the file with line numbers in front of each line, like this:
-![image](https://user-images.githubusercontent.com/116583927/215142855-cb3466e4-f935-42e3-aa1e-6445aa248687.png)
-
+![image](https://user-images.githubusercontent.com/116583927/215142855-cb3466e4-f935-42e3-aa1e-6445aa248687.png)  
+  
+### multiple files
 You can also use the command to concatenate multiple files and display the result, for example:  
 `cat file1.txt file2.txt`  
 ![image](https://user-images.githubusercontent.com/116583927/215142733-98edf031-5a67-43a2-beee-fa6722af9a12.png)
