@@ -1,0 +1,3 @@
+-Cat   
+-cd   
+-chmod   
